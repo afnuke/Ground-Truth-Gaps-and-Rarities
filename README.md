@@ -13,6 +13,8 @@ Every entry here starts the same way: somebody spotted something. Then it gets c
 ## What's here so far
 
 - **Entry 001 — [The Missing 13](missing-13.md).** A hospital operating suite with 33 operating rooms and no OR 13. The fear of 13 is real; its ancient pedigree mostly is not. Buildings, hospitals and airlines skip the number all over the world — and the studies say the number itself does no harm. Full research, with sources and confidence labels, in [missing-13.md](missing-13.md). How entries are checked is in [METHOD.md](METHOD.md).
+- **Entry 002 — [Webb by the Numbers](webb-numbers.md).** "The $10 billion telescope" is three different totals wearing one number: $8.803 billion of NASA development, a $9.66 billion NASA lifecycle, and ESA's ~$10 billion all-partner round figure. The gold on the mirror is 48.25 grams — calculated, not weighed — and the famous "100" is its thickness in nanometres, not its mass. Measured, modelled, calculated and rounded figures, each labelled, in [webb-numbers.md](webb-numbers.md).
+- **Entry 003 — [The Count Nobody Can Count](ingredient-count.md).** A televised claim: 400 legal ingredients in Europe, 4,000 to 10,000 in America. Checked, the two numbers count different shelves — Europe's is one category of 352, America's is everything that can touch food — and counted the same way they sit at ~4,493 vs ~5,010. The real gap is underneath: thanks to the 1958 GRAS exemption, nobody, on either side, publishes one clean count. Full research in [ingredient-count.md](ingredient-count.md).
 
 ## The stance
 
