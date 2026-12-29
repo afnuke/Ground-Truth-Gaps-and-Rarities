@@ -1,8 +1,8 @@
 # Ground Truth — Gaps & Rarities
 
-<!-- VIDEO SLOT: the lane's explainer Short will be embedded here when it exists (YouTube, AI disclosure set), the same as the other Ground Truth research pages. No video has been made for this lane yet — this slot is intentionally empty. -->
+<iframe width="315" height="560" src="https://www.youtube.com/embed/RnBRR3SiLJE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-**Explainer video: pending.** When the lane's Short is published it will sit at the top of this page, the same as the other Ground Truth research pages.
+Watch on YouTube: https://youtube.com/shorts/RnBRR3SiLJE
 
 Most of the Ground Truth series reads filings — the numbers institutions publish about themselves. This lane reads the other kind of record: the world as it is actually arranged. A number missing from a hallway. A row that isn't in the plane. A figure everybody repeats that nobody ever measured.
 

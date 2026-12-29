@@ -1,10 +1,8 @@
 # The Missing 13 — why hospitals, buildings and airlines skip a number
 
-<!-- VIDEO SLOT (PENDING): the explainer Short for this entry will be embedded here, at the top of the page, once it exists — YouTube embed, AI disclosure set, per the Ground Truth research-pages template. No video has been made for this entry yet.
-<iframe width="315" height="560" src="https://www.youtube.com/embed/VIDEO_ID_PENDING" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
--->
+<iframe width="315" height="560" src="https://www.youtube.com/embed/RnBRR3SiLJE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-**Explainer video: pending** — when this entry's Short is published, it will be embedded at the top of this page.
+Watch on YouTube: https://youtube.com/shorts/RnBRR3SiLJE
 
 **The spark.** At Greenville Memorial Hospital in Greenville, SC, the operating rooms run 11, then on to 15 — there is no 13 — in a suite that Prisma Health's own recruiting copy describes as **33 operating rooms**. The skip was spotted on the ground by Bryan Lee. One honesty note before anything else: **no public source found documents that hospital's OR numbering either way** (see §3). What the record *does* show is that skipping 13 in operating suites is a documented, named practice at other hospitals, whose spokespeople openly cite superstition — so if Greenville does skip it, it is following a widespread convention, not doing something unusual.
 
