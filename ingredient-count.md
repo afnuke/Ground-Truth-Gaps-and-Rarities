@@ -1,10 +1,8 @@
 # The Count Nobody Can Count — 400 in Europe, 10,000 in America, and neither number counts the same shelf
 
-<!-- VIDEO SLOT (PENDING): the explainer Short for this entry will be embedded here, at the top of the page, once it exists — YouTube embed, AI disclosure set, per the Ground Truth research-pages template. No video has been made for this entry yet.
-<iframe width="315" height="560" src="https://www.youtube.com/embed/VIDEO_ID_PENDING" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
--->
+<iframe width="315" height="560" src="https://www.youtube.com/embed/1o2qIP6xKf8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-**Explainer video: pending** — when this entry's Short is published, it will be embedded at the top of this page.
+Watch on YouTube: https://youtube.com/shorts/1o2qIP6xKf8
 
 **The spark.** Watching a *60 Minutes* clip — the segment aired 15 February 2026, Bill Whitaker interviewing Health and Human Services Secretary Robert F. Kennedy Jr. — Bryan Lee caught a number going past and stopped it: *"Theres a number."* The number was this claim, in Kennedy's own words: **"In Europe, there's only 400 legal ingredients… [the FDA] does not know how many ingredients there are in American food. The estimates are between 4,000 and 10,000."** Bryan's read was blunt: he called it a lie. The check below shows what the record supports. The famous contrast does not survive it — but the reason it does not survive is more interesting than the claim: **the two sides are counting different shelves.** Europe's "400" counts one narrow category. America's "10,000" counts nearly everything that can touch food. Counted the same way, the two totals sit close together — and the real gap underneath the claim, the one nobody on either side can close, is that **no agency publishes one clean count of what is in the food supply.** That part of what Kennedy said is true, and it is documented in his own agency's rules.
 
